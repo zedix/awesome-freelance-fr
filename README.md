@@ -133,6 +133,7 @@
 - [Quickbooks](https://quickbooks.intuit.com/fr/facturation-en-ligne/)
 - [Zervant](https://www.zervant.com/)
 - [Wave](https://www.waveapps.com/accounting/freelancers)
+- [Toolkit Labs Invoice](https://ytinumoc.github.io/toolkitlabs-invoice/) — factures PDF navigateur gratuites; [licence commerciale EUR 249](https://buy.stripe.com/bJeeVea187TScZwb095Ne0k?client_reference_id=zedix-freelance-fr-v1) white-label, 6 modèles, batch CSV sans compte
 
 
 ## Création d’entreprise
