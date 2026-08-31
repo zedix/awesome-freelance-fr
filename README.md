@@ -156,3 +156,4 @@
 - [Pylote](https://pylote.io/)
 - [Freely](https://www.freely.tax/)
 - [Wethos](https://www.wethos.co/)
+- [Ibis](https://cartonpliant.github.io/ibis/) — Composeur de page d'offre dans le navigateur (gratuit avec filigrane, Pro 9 €).
