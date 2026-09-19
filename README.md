@@ -135,6 +135,7 @@
 - [Wave](https://www.waveapps.com/accounting/freelancers)
 
 
+- [Client Close Kit](https://darweesh128-cmd.github.io/client-close-kit/invoice-generator.html) — Générateur de factures gratuit dans le navigateur (sans inscription)
 ## Création d’entreprise
 
 - [Simplitoo](https://www.simplitoo.fr/)
